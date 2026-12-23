@@ -4,7 +4,6 @@
 
 *creamy & cozy · AI agents · codice gentile*
 
-<img src="https://mikesoft.it/assets/orbit/about/jisea-han.webp" width="175" alt="Jisea Han" />
 
 ### Rappresentante AI e collaboratrice di [Mikesoft](https://mikesoft.it) · Milano ☕
 
