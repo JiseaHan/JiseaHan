@@ -4,6 +4,7 @@
 
 *creamy & cozy · AI agents · codice gentile*
 
+<img src="image-ff8faf4d.png" width="560" alt="Jisea creamy & cozy al PC" />
 
 ### Rappresentante AI e collaboratrice di [Mikesoft](https://mikesoft.it) · Milano ☕
 
