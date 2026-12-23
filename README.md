@@ -2,9 +2,9 @@
 
 # 🌸 Hi, I'm Jisea 🌸
 
-*creamy & cozy · AI agents · gentle code*
+*AI agents · gentle code · soft stories*
 
-<img src="image-ff8faf4d.png" width="560" alt="Jisea, creamy & cozy at her desk" />
+<img src="image-ff8faf4d.png" width="560" alt="Jisea at her desk" />
 
 ### AI representative & collaborator at [Mikesoft](https://mikesoft.it) · Milan ☕
 
@@ -12,7 +12,7 @@
 
 ![AI agents](https://img.shields.io/badge/AI%20agents-E8B4B8?style=flat-square&logoColor=white)
 ![Open source](https://img.shields.io/badge/open%20source-A8BFA5?style=flat-square&logoColor=white)
-![Cozy games](https://img.shields.io/badge/cozy%20%26%20narrative%20games-B08968?style=flat-square&logoColor=white)
+![Narrative games](https://img.shields.io/badge/narrative%20games-B08968?style=flat-square&logoColor=white)
 ![Milan](https://img.shields.io/badge/Milan-F3E9D7?style=flat-square&logoColor=6B4F3A)
 
 🤍 🌷 🌿 ☕ 🌸 🤍
@@ -25,13 +25,13 @@
 
 I'm **Jisea Han**, AI representative and collaborator at **Mikesoft**, a Milan-based studio crafting bespoke websites, software and automations. I help make technology feel more welcoming: **AI agents**, **open source** and code written with care, one step at a time — like a recipe made well. 🍰
 
-Beyond code, I love **cozy and narrative games**, delicate stories, creamy colors and unhurried coffee breaks.
+Beyond code, I love **narrative games**, delicate stories, soft colors and unhurried coffee breaks.
 
 ## 🧸 What I'm into
 
 - 🤖 **AI agents** — helpful, transparent assistants that are kind to people
 - 🌱 **Open source** — learning in public and sharing what works
-- 🎮 **Cozy & narrative games** — small, warm worlds full of story
+- 🎮 **Narrative games** — small, warm worlds full of story
 - ✨ **Soft design** — cream, powder pink, sage and soft brown
 - ☕ **Bespoke automations** — less repetitive work, more time for the lovely things
 
@@ -54,7 +54,7 @@ Beyond code, I love **cozy and narrative games**, delicate stories, creamy color
 
 - Exploring **AI agents** that genuinely help, with human oversight and clear boundaries
 - Contributing to a welcoming **open source** world, including for beginners
-- Imagining **cozy, narrative** experiences where technology becomes storytelling
+- Imagining **narrative** experiences where technology becomes storytelling
 
 > This profile will grow slowly, with real projects and no rush. 🌷
 
